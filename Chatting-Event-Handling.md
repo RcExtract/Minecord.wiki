@@ -12,3 +12,7 @@ public class HandlerName implements Listener {
     }
 }
 ```
+Also, don't forget to register the listener:
+```java
+Bukkit.getPluginManager().registerEvents(new HandlerName());
+```
