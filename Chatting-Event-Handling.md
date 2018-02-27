@@ -10,4 +10,5 @@ public class HandlerName implements Listener {
     public void onUserMessage(UserMessageEvent event) {
         //Put your handler code here.
     }
-}```
+}
+```
