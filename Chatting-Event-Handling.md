@@ -19,3 +19,9 @@ Bukkit.getPluginManager().registerEvents(new HandlerName());
 ```
 # Methods Explanation
 _Due to fancy chat message has not been built, this section will receive a large update in the future. Besides, the UserMessageEvent will re-implement the API update of ChannelManager removal and multichat release, so more updates to this section will be coming soon._
+- `getIdentifier()`: Gets the message identifier.
+- `getMessage()`: Gets the message.
+- `getChannel()`: Gets where the message is sent.
+- `getRecipients()`: Gets the users receiving this message regardless their online state.
+- `getTags()`: Currenty disabled until the fancy chat message update releases.
+- `getFinalMessage()`: Currently disabled until the fancy chat message update releases.
