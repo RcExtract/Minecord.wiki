@@ -1,5 +1,5 @@
 This page shows what you will need to know about the chat management system before going on.
 # Server
-From the user side, A server is not a minecraft server. Like the "Server" in Discord, it contains multiple channels (chatrooms), with settings which apply to all channels, like ranks, joining configuration, etc. From the programmer side, Server is a class that store properties its channels share, and properties towards User which is not channel specific.
+A server is a group for necessary components for the chat system to work to store inside, typically a place for storing channels, and a place for users to choose a channel and start to chat. It stores channels, ranks and preferences towards user. Components can only apply to other components in the same server.
 # Channel
-A channel is a class that store properties of a chatroom, and properties towards User (coming soon).
+A channel is a group for front components for the chat system to work to store inside, typically a place for chatting.
