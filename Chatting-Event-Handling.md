@@ -4,9 +4,10 @@ This plugin uses an AsyncPlayerChatEvent handler to detect chatting and get its 
 > The AsyncPlayerChatEvent handler inside Minecord has its EventPriority set to HIGHEST so it will try to take most modifications from handlers which does not implement the API of Minecord properly.
 # Make a UserMessageEvent handler
 Making an event handler of it is same as handling other events:
-    public class HandlerName implements Listener {
-        @EventHandler
-        public void onUserMessage(UserMessageEvent event) {
-            //Put your handler code here.
-        }
+```java
+public class HandlerName implements Listener {
+    @EventHandler
+    public void onUserMessage(UserMessageEvent event) {
+        //Put your handler code here.
     }
+}```
